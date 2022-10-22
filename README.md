@@ -6,7 +6,9 @@ To run this code, simply run
 ```
 python scrape_jockey.py
 ```
-and a JSON file will be automatically generated after about one minute. 
+and a JSON file will be automatically generated after about one minute. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON file can copy and paste the content of the JSON file to the following site:
+
+http://jsonviewer.stack.hu/
 
 Still, there are possibilities to improve the code:
 * Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address banned.
