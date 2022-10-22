@@ -37,7 +37,7 @@ Not all markets are scraped for now. Only the following markets are scraped when
 * totalGoals (總入球/Total Goals)
 * firstTeamToScore (第一隊入球/First Team to Score)
 * nextTeamToScore (下一隊入球/Next Team to Score)
-* firstGoalScorer (首名入球/First Goalscorer)
+* firstGoalScorer (首名入球/First Scorer)
 * champion (冠軍/Champion)
 * toQualify (晉級隊伍/To Qualify)
 
