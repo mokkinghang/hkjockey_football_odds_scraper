@@ -2,7 +2,7 @@
 
 This Python project aims at scraping the odds of all currently available football games by the Hong Kong Jockey Club (HKJC) by sending requests to the JSON API of the official site (Fortunately we do not need something like Selenium which is typically slower and occupies more memories, as for the case of most overseas bookmakers and betting exchanges). It takes approximate one minute to scrape all games (approximately 100-200 games are open for betting at one moment) and output a single, easily readible JSON file with unnecessary information removed. When combined with odds scrapers of other bookmakers, we may be able to find arbitrage opportunities if the HKJC gives a wrong odd, even at a very short time. Although I assume it is unlikely, since HKJC typically gives very bad odds due to its monopoly in Hong Kong. Still it would be interesting to know whether such opportunities exist. 
 
-Warning: DO NOT TRY arbitraging with overseas bookmakers if you are in Hong Kong since it is against Hong Kong's Gambling Ordinance. 
+Warning: DO NOT ATTEMPT arbitraging with overseas bookmakers if you are in Hong Kong since it is against Hong Kong's Gambling Ordinance. 
 
 To run this code, simply run
 ```
