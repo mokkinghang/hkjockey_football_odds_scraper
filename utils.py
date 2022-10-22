@@ -10,8 +10,6 @@ def scrape_inplay_matchIDs():
     res = session.get(url, headers=headers)
     cookies = dict(res.cookies)
     jockey_dict_main = json.loads(res.text)
-    with open('main_dict.json', 'w', encoding='utf-8') as f:
-        json.dump(jockey_dict_main, f)
     matchIDs = []
     for match in jockey_dict_main['matches']:
         matchID = match['matchID']
