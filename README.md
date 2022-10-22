@@ -14,7 +14,7 @@ http://jsonviewer.stack.hu/
 
 Still, there are possibilities to improve the code:
 * Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
-* Use asynchronous instead of synchronous programming for sending a large amount of API requests. It typically significantly reduces the running time when the code involves sending a large amount of requests to an API. 
+* Use asynchronous instead of synchronous programming with the help of the `asyncio` library for sending a large amount of API requests. It typically significantly reduces the running time when the code involves sending a large amount of requests to an API. 
 
 Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, but I didn't add them because I personally don't need them and have no interests in them.  
 
