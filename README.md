@@ -18,6 +18,25 @@ Still, there are possibilities to improve the code:
 * Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
 * Use asynchronous instead of synchronous programming with the help of the `asyncio` library for sending a large amount of API requests. It typically significantly reduces the running time when the code involves sending a large amount of requests to an API. 
 
-Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, but I didn't add them because I personally don't need them and have no interests in them.  
+Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, but I didn't add them because I personally don't need them and have no interests in them. 
 
 The code works on 22/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
+
+## Scraped markets
+Not all markets are scraped for now. Only the following markets are scraped when they are available:
+* matchOdds (主客和)
+* halfTime (半場主客和)
+* halfFullTime (半全場)
+* correctScore (波膽)
+* halfTimeScore (半場波膽)
+* handicap (讓球)
+* higherLower (入球大細)
+* higherLowerHalfTime (半場入球大細)
+* higherLowerCorners (開出角球大細)
+* oddOrEven (入球單雙)
+* totalGoals (總入球)
+* firstTeamToScore (第一隊入球)
+* nextTeamToScore (下一隊入球)
+* firstGoalScorer (首名入球)
+* champion (冠軍)
+* toQualify (晉級隊伍)
