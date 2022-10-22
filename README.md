@@ -11,8 +11,8 @@ and a JSON file will be automatically generated after about one minute. One exam
 http://jsonviewer.stack.hu/
 
 Still, there are possibilities to improve the code:
-* Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address banned.
-* Use asynchronous instead of synchronous programming for sending a large amount of API requests.
+* Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address banned;
+* Use asynchronous instead of synchronous programming for sending a large amount of API requests: it typically significantly reduces the running time when the code involves sending a large amount of requests to an API. 
 
 Note that the odds of special events (such as "[player] achieves at least two goals and both teams had goals") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, I didn't add them because I personally don't need them.  
 
