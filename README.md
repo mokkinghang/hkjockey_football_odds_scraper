@@ -24,19 +24,22 @@ The code works on 22/10/2022. It is not guaranteed that it will work in the futu
 
 ## Scraped markets
 Not all markets are scraped for now. Only the following markets are scraped when they are available:
-* matchOdds (主客和)
-* halfTime (半場主客和)
-* halfFullTime (半全場)
-* correctScore (波膽)
-* halfTimeScore (半場波膽)
-* handicap (讓球)
-* higherLower (入球大細)
-* higherLowerHalfTime (半場入球大細)
-* higherLowerCorners (開出角球大細)
-* oddOrEven (入球單雙)
-* totalGoals (總入球)
-* firstTeamToScore (第一隊入球)
-* nextTeamToScore (下一隊入球)
-* firstGoalScorer (首名入球)
-* champion (冠軍)
-* toQualify (晉級隊伍)
+* matchOdds (主客和/HAD)
+* halfTime (半場主客和/First Half HAD)
+* halfFullTime (半全場/Half Full)
+* correctScore (波膽/Correct Score)
+* halfTimeScore (半場波膽/First Half Correct Score)
+* handicap (讓球/Handicap)
+* higherLower (入球大細/HiLo)
+* higherLowerHalfTime (半場入球大細/First Half HiLo)
+* higherLowerCorners (開出角球大細/Corner Taken HiLo)
+* oddOrEven (入球單雙/Odd Even)
+* totalGoals (總入球/Total Goals)
+* firstTeamToScore (第一隊入球/First Team to Score)
+* nextTeamToScore (下一隊入球/Next Team to Score)
+* firstGoalScorer (首名入球/First Goalscorer)
+* champion (冠軍/Champion)
+* toQualify (晉級隊伍/To Qualify)
+
+Note that both handicap and handicap HAD are included in the same key "handicap". 
+
