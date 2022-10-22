@@ -13,3 +13,5 @@ Still, there are possibilities to improve the code:
 * Use asynchronous instead of synchronous programming for sending a large amount of API requests.
 
 Note that the odds of special events (such as "[player] achieves at least two goals and both teams had goals") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, I didn't add them because I personally don't need them.  
+
+The code works on 22/10/2022. There is not guarantee that it will work in the future since HKJC hates scraping, just like any other bookmakers, and they often change the website layout for that. 
