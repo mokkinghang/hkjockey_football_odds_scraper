@@ -23,7 +23,7 @@ Note that the odds of special events (such as "[player] scores at least two goal
 The code works on 22/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
 
 ## Scraped markets
-Not all markets are scraped for now. Only the following markets are scraped when they are available (in the brakets are the official names of the markets in the HKJC official website - the keys are different because some are referenced from how the markets are called in overseas bookmakers/betting exchanges like Betfair):
+Not all markets are scraped for now. Only the following markets are scraped when they are available (in the brakets are the official names of the markets in the HKJC official website - some keys are named different because some are referenced from how the markets are called in overseas bookmakers/betting exchanges like Betfair):
 * matchOdds (主客和/HAD)
 * halfTime (半場主客和/First Half HAD)
 * halfFullTime (半全場/Half Full)
