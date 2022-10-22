@@ -4,7 +4,7 @@ This Python project aims at scraping the odds of all currently available footbal
 
 Betting exchanges like Betfair provides some best odds in the sports betting market, therefore the next step will be to scrape Betfair and compare the odds to see whether there are any chances of profitability. Even if not, it would be an interesting project to improve web scraping skills. 
 
-**Warning: DO NOT ATTEMPT arbitraging with overseas bookmakers if you are in Hong Kong since it is against Hong Kong's Gambling Ordinance.**
+**Warning: DO NOT ATTEMPT arbitraging with overseas bookmakers if you are in Hong Kong since it is a violation against Hong Kong's Gambling Ordinance.**
 
 To run this code, simply run
 ```
