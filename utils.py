@@ -36,51 +36,51 @@ def scrape_fcs(match_dict, score_keys_dict):
     return fcs_dict
 
 def scrape_hil(match_dict):
-    # Higher/lower
+    # Over/Under goals
     hil_dict = dict()
     hilo_lines = []
-    hilo_odds_high = []
-    hilo_odds_low = []
+    hilo_odds_over = []
+    hilo_odds_under = []
     for line in match_dict['hilodds']['LINELIST']:
         hilo_lines.append(line['LINE'])
-        hilo_odds_high.append(line['H'].split('@')[1])
-        hilo_odds_low.append(line['L'].split('@')[1])
+        hilo_odds_over.append(line['H'].split('@')[1])
+        hilo_odds_under.append(line['L'].split('@')[1])
     for i,key in enumerate(hilo_lines):
         hil_dict[key] = dict()
-        hil_dict[key]['high'] = hilo_odds_high[i]
-        hil_dict[key]['low'] = hilo_odds_low[i]
+        hil_dict[key]['over'] = hilo_odds_over[i]
+        hil_dict[key]['under'] = hilo_odds_under[i]
     return hil_dict
 
 def scrape_fhl(match_dict):
-    # Higher/lower (half time)
+    # Over/under goals (half time)
     fhl_dict = dict()
     hilo_lines = []
-    hilo_odds_high = []
-    hilo_odds_low = []
+    hilo_odds_over = []
+    hilo_odds_under = []
     for line in match_dict['fhlodds']['LINELIST']:
         hilo_lines.append(line['LINE'])
-        hilo_odds_high.append(line['H'].split('@')[1])
-        hilo_odds_low.append(line['L'].split('@')[1])
+        hilo_odds_over.append(line['H'].split('@')[1])
+        hilo_odds_under.append(line['L'].split('@')[1])
     for i,key in enumerate(hilo_lines):
         fhl_dict[key] = dict()
-        fhl_dict[key]['high'] = hilo_odds_high[i]
-        fhl_dict[key]['low'] = hilo_odds_low[i]
+        fhl_dict[key]['over'] = hilo_odds_over[i]
+        fhl_dict[key]['under'] = hilo_odds_under[i]
     return fhl_dict
 
 def scrape_chl(match_dict):
-    # Higher/lower corner
+    # Over/under corner
     chl_dict = dict()
     hilo_lines = []
-    hilo_odds_high = []
-    hilo_odds_low = []
+    hilo_odds_over = []
+    hilo_odds_under = []
     for line in match_dict['chlodds']['LINELIST']:
         hilo_lines.append(line['LINE'])
-        hilo_odds_high.append(line['H'].split('@')[1])
-        hilo_odds_low.append(line['L'].split('@')[1])
+        hilo_odds_over.append(line['H'].split('@')[1])
+        hilo_odds_under.append(line['L'].split('@')[1])
     for i,key in enumerate(hilo_lines):
         chl_dict[key] = dict()
-        chl_dict[key]['high'] = hilo_odds_high[i]
-        chl_dict[key]['low'] = hilo_odds_low[i]
+        chl_dict[key]['high'] = hilo_odds_over[i]
+        chl_dict[key]['low'] = hilo_odds_under[i]
     return chl_dict
 
 def scrape_nts(match_dict):
@@ -236,19 +236,19 @@ def generate_odds_dict(match_dict, matchID):
     # Higher/lower
     if "HIL" in definedPools:
         try:
-            odds_dict['higherLower'] = scrape_hil(match_dict)
+            odds_dict['overUnderGoals'] = scrape_hil(match_dict)
         except:
             pass
     # Higher/lower (half time)
     if "FHL" in definedPools:
         try:
-            odds_dict['higherLowerHalfTime'] = scrape_fhl(match_dict)
+            odds_dict['overUnderGoalsHalfTime'] = scrape_fhl(match_dict)
         except:
             pass
     # Higher/lower corner
     if "CHL" in definedPools:
         try:
-            odds_dict['higherLowerCorners'] = scrape_chl(match_dict)
+            odds_dict['overUnderCorners'] = scrape_chl(match_dict)
         except:
             pass
     # Odd/even
