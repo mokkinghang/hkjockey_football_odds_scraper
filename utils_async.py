@@ -36,7 +36,7 @@ def scrape_matches(matchIDs, session):
         odds_dict = generate_odds_dict(match_dict, matchID)
         odds_list.append(odds_dict)
         print("{}: {} vs {}".format(odds_dict['league'], odds_dict['homeTeam'], odds_dict['awayTeam']))
-    return odds_list
+    return sorted(odds_list, key=lambda d: d['matchTime']) 
 
 # The following functions scrape different pools from the downloaded JSON match_dict
 def scrape_had(match_dict):
