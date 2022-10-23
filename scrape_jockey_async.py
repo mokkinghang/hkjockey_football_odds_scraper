@@ -1,5 +1,6 @@
 import json
-from utils_async import *
+from requests_async import *
+from utils import *
 import time
 
 MAX_WORKERS = 5    # Adjust this variable to control the frequency of sending requests

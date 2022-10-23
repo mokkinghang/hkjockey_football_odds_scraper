@@ -1,6 +1,6 @@
-import requests, json
-from utils_sync import *
-import time
+import requests, json, time
+from requests_sync import *
+from utils import *
 
 if __name__ == '__main__':
     start = time.time()
