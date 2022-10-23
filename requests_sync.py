@@ -2,6 +2,7 @@ import requests, json
 
 url = "https://bet.hkjc.com/football/getJSON.aspx?jsontype=odds_had.aspx"
 url_match = "https://bet.hkjc.com/football/getJSON.aspx?jsontype=odds_allodds.aspx&matchid={}"
+url_match_inplay = "https://bet.hkjc.com/football/getJSON.aspx?jsontype=odds_inplay_all.aspx&matchid={}"
 user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36"
 headers = {'User-Agent': user_agent}
 
@@ -11,13 +12,19 @@ def scrape_inplay_matchIDs():
     cookies = dict(res.cookies)
     jockey_dict_main = json.loads(res.text)
     matchIDs = []
+    matchStates = []
     for match in jockey_dict_main['matches']:
         matchID = match['matchID']
+        matchState = match['matchState']
         matchIDs.append(matchID)
-    return matchIDs, session, cookies
+        matchStates.append(matchState)
+    return matchIDs, matchStates, session, cookies
 
-def scrape_single_match(matchID, session, cookies):
-    res = session.post(url_match.format(matchID), cookies=cookies)
+def scrape_single_match(matchID, matchState, session, cookies):
+    if matchState == 'PreEvent':
+        res = session.post(url_match.format(matchID), cookies=cookies)
+    else:
+        res = session.post(url_match_inplay.format(matchID), cookies=cookies)       
     match_json = json.loads(res.text)
     # Loop through the json to find the match dictionary that corresponds to the match we are scraping
     for idx, match in enumerate(match_json['matches']):

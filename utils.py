@@ -170,7 +170,7 @@ def scrape_ttg(match_dict):
     ttg_dict['>7'] = match_dict['ttgodds']['M7'].split('@')[1]
     return ttg_dict
 
-def generate_odds_dict(match_dict, matchID):
+def generate_odds_dict(match_dict, matchID, matchState):
     # Check inplayPools
     definedPools = match_dict['definedPools']
     odds_dict = dict()
@@ -181,7 +181,10 @@ def generate_odds_dict(match_dict, matchID):
     odds_dict['matchTime'] = match_dict['matchTime']
     odds_dict['statuslastupdated'] = match_dict['statuslastupdated']
     odds_dict['matchID'] = match_dict['matchID']
-    link_root = 'https://bet.hkjc.com/football/odds/odds_allodds.aspx?lang=CH&tmatchid={}'
+    if matchState == "PreEvent":
+        link_root = 'https://bet.hkjc.com/football/odds/odds_allodds.aspx?lang=CH&tmatchid={}'
+    else:
+        link_root = 'https://bet.hkjc.com/football/odds/odds_inplay_all.aspx?lang=CH&tmatchid={}'
     odds_dict['link'] = link_root.format(match_dict['matchID'])
 
     score_keys_dict = {

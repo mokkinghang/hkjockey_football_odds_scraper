@@ -7,8 +7,8 @@ MAX_WORKERS = 5    # Adjust this variable to control the frequency of sending re
 
 if __name__ == '__main__':
     start = time.time()
-    matchIDs, session = scrape_inplay_matchIDs(max_workers=MAX_WORKERS)
-    odds_list = scrape_matches(matchIDs, session)
+    matchIDs, matchStates, session = scrape_inplay_matchIDs(max_workers=MAX_WORKERS)
+    odds_list = scrape_matches(matchIDs, matchStates, session)
     with open('odds.json', 'w', encoding='utf-8') as f:
         json.dump(odds_list, f)
     end = time.time()
