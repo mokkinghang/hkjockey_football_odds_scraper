@@ -297,4 +297,7 @@ def generate_odds_dict(match_dict, matchID, matchState):
         except:
             pass
 
+    # Remove empty keys
+    odds_dict = dict((k, v) for k, v in odds_dict.items() if v)
+
     return odds_dict
