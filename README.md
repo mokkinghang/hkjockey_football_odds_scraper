@@ -26,7 +26,9 @@ After the execution of the code, a JSON file will be automatically generated. On
 
 http://jsonviewer.stack.hu/
 
-Still, there are possibilities to improve the code. For instance, we can use free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
+Still, there are possibilities to improve the code. For instance, we can use free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code. 
+
+A bug needing to fix: The odds of some closed markets are still shown for live games. For instance, when the game is already at 3-0, the old odd of correct score bet of 1-0 is still shown in the JSON object. 
 
 The code works on 23/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
 
