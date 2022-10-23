@@ -6,17 +6,25 @@ Betting exchanges like Betfair provides some best odds in the sports betting mar
 
 **Warning: DO NOT ATTEMPT arbitraging with overseas bookmakers if you are in Hong Kong since it is a violation against Hong Kong's Gambling Ordinance.**
 
-To run this code, simply run
+For the first time running this code, install the required packages by
 ```
-python scrape_jockey.py
+pip install -r requirements.txt
 ```
-and a JSON file will be automatically generated after about one minute. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON file can copy and paste the content of the JSON file to the following site:
+There are two choices for running this code, the synchronous version and the asynchronous version. To run the synchronous version:
+```
+python scrape_jockey_sync.py
+```
+And the asynchronous version:
+```
+python scrape_jockey_async.py
+```
+The synchronous version takes a longer time (approximately 40 to 60 seconds) and the asynchronous version takes shorter time (approximately 10 to 30 seconds). However, the downside of the asynchronous version is that the connection may fail due to high frequency of requests. The code does not handle this and will give error messages. You can adjust the number of workers by changing the variable `MAX_WORKERS` in `scrape_jockey_async.py`. The synchronous version sends requests at a lower frequency and it normally doesn't lead to failure of connection. 
+
+After the execution of the code, a JSON file will be automatically generated. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON file can copy and paste the content of the JSON file to the following site:
 
 http://jsonviewer.stack.hu/
 
-Still, there are possibilities to improve the code:
-* Scrape free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
-* Use asynchronous instead of synchronous programming with the help of the `asyncio` library for sending a large amount of API requests. It typically significantly reduces the running time when the code involves sending a large amount of requests to an API. 
+Still, there are possibilities to improve the code. For instance, we can use free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
 
 Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, but I didn't add them because I personally don't need them and have no interests in them. 
 
