@@ -28,7 +28,7 @@ http://jsonviewer.stack.hu/
 
 Still, there are possibilities to improve the code. For instance, we can use free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
 
-Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in `util.py` for this, but I didn't add them because I personally don't need them and have no interests in them. 
+Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in utils for this, but I didn't add them because I personally don't need them and have no interests in them. 
 
 The code works on 22/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
 
