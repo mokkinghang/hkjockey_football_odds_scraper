@@ -22,7 +22,7 @@ python scrape_jockey_async.py
 ```
 The synchronous version takes a longer time (approximately 40 to 60 seconds) and the asynchronous version takes shorter time (approximately 10 to 30 seconds). However, the downside of the asynchronous version is that the connection may fail due to high frequency of requests. The code does not handle this and will give error messages. You can adjust the number of workers by changing the variable `MAX_WORKERS` in `scrape_jockey_async.py`. The synchronous version sends requests at a lower frequency and it normally doesn't lead to failure of connection. 
 
-After the execution of the code, a JSON file will be automatically generated. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON file can copy and paste the content of the JSON file to the following site:
+After the execution of the code, a JSON file will be automatically generated. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON object can copy and paste the content of the JSON file to the following site:
 
 http://jsonviewer.stack.hu/
 
