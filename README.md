@@ -55,5 +55,5 @@ Not all markets are scraped for now. Only the following markets are scraped when
 
 Note that both handicap and handicap HAD are included in the same key "handicap". 
 
-Note that the odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in utils for this, but I didn't add them because I personally don't need them and have no interests in them. 
+The odds of special events (such as "[player] scores at least two goals and both teams score in the game") are NOT scraped because they usually do not provide any arbitrage opportunities. Still it would be easy to add extra functions in utils for this, but I didn't add them because I personally don't need them and have no interests in them. 
 
