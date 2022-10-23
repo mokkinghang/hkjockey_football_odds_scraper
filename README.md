@@ -6,6 +6,8 @@ Betting exchanges like Betfair provides some best odds in the sports betting mar
 
 **Warning: DO NOT ATTEMPT arbitraging with overseas bookmakers if you are in Hong Kong since it is a violation against Hong Kong's Gambling Ordinance.**
 
+## Code execution
+
 For the first time running this code, install the required packages by
 ```
 pip install -r requirements.txt
