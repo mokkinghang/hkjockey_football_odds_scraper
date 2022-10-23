@@ -88,7 +88,7 @@ def scrape_nts(match_dict):
     nts_dict = dict()
     nts_dict['home'] = match_dict['ntsodds'][0]['H'].split('@')[1]
     nts_dict['noGoal'] = match_dict['ntsodds'][0]['N'].split('@')[1]
-    nts_dict['away'] = match_dict['ntsodds'][0]['N'].split('@')[1]
+    nts_dict['away'] = match_dict['ntsodds'][0]['A'].split('@')[1]
     return nts_dict
 
 def scrape_tql(match_dict):
