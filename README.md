@@ -22,13 +22,13 @@ python scrape_jockey_async.py
 ```
 The synchronous version takes a longer time (approximately 40 to 60 seconds) and the asynchronous version takes shorter time (approximately 10 to 30 seconds). However, the downside of the asynchronous version is that the connection may fail due to high frequency of requests. The code does not handle this and will give error messages. You can adjust the number of workers by changing the variable `MAX_WORKERS` in `scrape_jockey_async.py`. The synchronous version sends requests at a lower frequency and it normally doesn't lead to failure of connection. 
 
-After the execution of the code, a JSON file will be automatically generated. One example of the generated JSON file on 22/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON object can copy and paste the content of the JSON file to the following site:
+After the execution of the code, a JSON file will be automatically generated. One example of the generated JSON file on 23/10/2022 is in the repository. Those who are interested in visualizing the structure of the generated JSON object can copy and paste the content of the JSON file to the following site:
 
 http://jsonviewer.stack.hu/
 
 Still, there are possibilities to improve the code. For instance, we can use free proxies for sending requests to the API to reduce the risk to be noticed by the HKJC and have your IP address blocked. Before this is implemented, it is recommended to use a VPN when running the code.
 
-The code works on 22/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
+The code works on 23/10/2022. It is not guaranteed that it will work in the future since HKJC hates scraping, just like most of the bookmakers in the world, and they are known for often changing their website layout and probably the JSON API for that. 
 
 ## Scraped markets
 The list of football betting markets available in HKJC and their descriptions: 
