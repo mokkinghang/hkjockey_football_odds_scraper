@@ -12,7 +12,7 @@ if __name__ == '__main__':
         odds_dict = generate_odds_dict(match_dict, matchID, matchState)
         odds_dict_list.append(odds_dict)
         print("{}: {} vs {}".format(odds_dict['league'], odds_dict['homeTeam'], odds_dict['awayTeam']))
-    odds_dict_list = sorted(odds_dict_list, key=lambda d: d['matchTime']) 
+    odds_dict_list = sorted(odds_dict_list, key=lambda d: (d['matchTime'], d['league']))
     with open('odds.json', 'w', encoding='utf-8') as f:
         json.dump(odds_dict_list, f)
     end = time.time()

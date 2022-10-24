@@ -55,4 +55,4 @@ def scrape_matches(matchIDs, matchStates, session):
         odds_dict = generate_odds_dict(match_dict, matchID, matchState)
         odds_list.append(odds_dict)
         print("{}: {} vs {}".format(odds_dict['league'], odds_dict['homeTeam'], odds_dict['awayTeam']))
-    return sorted(odds_list, key=lambda d: d['matchTime']) 
+    return sorted(odds_list, key=lambda d: (d['matchTime'], d['league'])) 
